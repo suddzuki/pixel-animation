@@ -2,7 +2,8 @@
 
 Этот проект представляет собой интерактивную демонстрацию 2D-анимации персонажа, созданную с использованием чистого JavaScript и HTML5 Canvas.
 
-![демо](https://i.imgur.com/placeholder.gif) <!-- Замените на свою гифку/скриншот -->
+<img width="1330" height="1141" alt="изображение" src="https://github.com/user-attachments/assets/81090589-262d-4074-a3e4-c9618a686b53" />
+
 
 ## О проекте
 
